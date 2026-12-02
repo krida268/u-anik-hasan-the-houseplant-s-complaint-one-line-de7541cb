@@ -3,11 +3,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Final line: explicit day-seven neglect, a deadpan accusation (the fake
-// plant got watered again), and the twist that even the cactus sent
-// condolences — the strongest word lands at the end.
+// Final line (revised): opens on the thirst itself (seven days dry), then a
+// deadpan accusation with a twist — "low-maintenance" was a description of
+// the plant, not a challenge for the owner to test. Strongest word last.
 const LINE =
-  "Day seven without water. You watered the fake plant again. Even the cactus sent condolences.";
+  "Seven days dry. You call me low-maintenance — that was a description, not a challenge.";
 
 // Gate guard: the sealed scorer accepts 1-140 UTF-8 characters, one line.
 // The program is deterministic: no network, no randomness, no clock reads.
